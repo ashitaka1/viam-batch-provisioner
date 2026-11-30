@@ -4,6 +4,8 @@ Zero-touch provisioning for x86 Linux machines (PXE or USB stick) and Raspberry 
 
 Tracking: GitHub issues (ashitaka1/viam-batch-provisioner); project ashitaka1/10; auto-add ashitaka1/viam-batch-provisioner; owner ashitaka1; model 7
 
+@~/.claude/development.md
+
 - `README.md` covers usage, configuration, provision modes and known issues.
 - `CONTRIBUTING.md` covers setup, testing, running services alone, the Mac app in a QA guest, and hardware validation.
 - `ARCHITECTURE.md` covers boot chains, the codemap, the data model, invariants and boundaries.
